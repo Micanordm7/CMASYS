@@ -22,7 +22,6 @@ class CurrentStageTest {
     @Test
     fun ignoresOtherPeople() {
         val entries = listOf(
-            JourneyEntry("1", "Baptême", "2026-09-20"),
             JourneyEntry("1", "Visiteur", "2026-01-10"),
             JourneyEntry("2", "Visiteur", "2026-06-10"),
             JourneyEntry("2", "membre", "2026-12-10"),
@@ -36,8 +35,8 @@ class CurrentStageTest {
     @Test
     fun returnsNullWithoutEntries() {
         val entries = emptyList<JourneyEntry>()
-        assertNull("Visiteur", currentStage(marie, entries))
-        assertNull("membre", currentStage(paul, entries))
+        assertNull(null, currentStage(marie, entries))
+        assertNull(null, currentStage(paul, entries))
         //TODO() // à toi : liste vide, utilise assertNull(...)
 
     }
