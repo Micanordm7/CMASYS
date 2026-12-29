@@ -1,7 +1,6 @@
 package com.example.cmasys.journey.domain
 
-import com.example.cmasys.members.domain.JourneyEntry
-import com.example.cmasys.members.domain.currentStage
+import com.example.cmasys.members.domain.Person
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertNull
