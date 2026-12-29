@@ -34,8 +34,8 @@ class CurrentStageTest {
     @Test
     fun returnsNullWithoutEntries() {
         val entries = emptyList<JourneyEntry>()
-        assertNull(null, currentStage(marie, entries))
-        assertNull(null, currentStage(paul, entries))
+        assertNull( currentStage(marie, entries))
+        assertNull( currentStage(paul, entries))
         //TODO() // à toi : liste vide, utilise assertNull(...)
 
     }
