@@ -15,11 +15,12 @@ import com.example.cmasys.members.domain.currentStage
 @Preview
 fun App() {
     MaterialTheme {
-        val marie = Person(id = "1", firstName = "Marie", lastName = "Exemple")
+        val marie = Person(id = "2", firstName = "Marie", lastName = "Exemple")
         val entries = listOf(
-            JourneyEntry("1", "Visiteur", "2026-01-10"),
+            JourneyEntry("2", "Visiteur", "2026-01-10"),
             JourneyEntry("1", "Études bibliques", "2026-05-02"),
             JourneyEntry("2", "Membre", "2026-08-15"),
+            JourneyEntry("1", "Baptême", "2026-09-20"),
         )
         Text("Etape : ${currentStage(marie, entries)}",
             Modifier.padding(24.dp),

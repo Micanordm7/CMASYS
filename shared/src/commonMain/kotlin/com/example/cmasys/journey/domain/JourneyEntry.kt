@@ -13,6 +13,6 @@ fun currentStage(person: Person, entries: List<JourneyEntry>): String? {
     // 2. prendre le plus récent
     // 3. renvoyer le nom de l'étape, ou null s'il n'y en a pas
     val currentStage  = entries.filter { it.personId == person.id }
-                        .maxByOrNull{it.stageName}?.stageName
+                        .maxByOrNull{it.enteredOn}?.stageName
     return currentStage;
 }
