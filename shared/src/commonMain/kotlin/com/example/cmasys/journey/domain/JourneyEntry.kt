@@ -12,7 +12,6 @@ fun currentStage(person: Person, entries: List<JourneyEntry>): String? {
     // 1. garder les passages de cette personne
     // 2. prendre le plus récent
     // 3. renvoyer le nom de l'étape, ou null s'il n'y en a pas
-    TODO()
     val currentStage  = entries.filter { it.personId == person.id }
                         .maxByOrNull{it.stageName}?.stageName
     return currentStage;
