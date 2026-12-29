@@ -1,6 +1,7 @@
-package com.example.cmasys.members.domain
+package com.example.cmasys.journey.domain
 
-import com.example.cmasys.journey.domain.Person
+import com.example.cmasys.members.domain.Person
+
 
 data class JourneyEntry(
     val personId: String,

@@ -7,9 +7,9 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import com.example.cmasys.journey.domain.Person
-import com.example.cmasys.members.domain.JourneyEntry
-import com.example.cmasys.members.domain.currentStage
+import com.example.cmasys.journey.domain.JourneyEntry
+import com.example.cmasys.journey.domain.currentStage
+import com.example.cmasys.members.domain.Person
 
 @Composable
 @Preview

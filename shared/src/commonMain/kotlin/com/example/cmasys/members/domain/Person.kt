@@ -1,4 +1,4 @@
-package com.example.cmasys.journey.domain
+package com.example.cmasys.members.domain
 
 data class Person(
     val id: String,
