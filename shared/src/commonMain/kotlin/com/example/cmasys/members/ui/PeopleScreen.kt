@@ -29,6 +29,11 @@ fun PeopleScreen( people: List<Person>,
                   entries: List<JourneyEntry>){
     var  query by remember { mutableStateOf("") }
     //val visiblePeople = people
+    val visiblePeople = people.filter { person ->
+                person.firstName.contains(query, ignoreCase = true) ||
+                person.lastName.contains(query, ignoreCase = true)
+
+    }
     Card {
         Column(horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.SpaceBetween,
@@ -46,8 +51,8 @@ fun PeopleScreen( people: List<Person>,
                 item {
                         Text("Liste des personnes", style = MaterialTheme.typography.bodyLarge)
                 }
-                items(people, key = {it.id}){ person ->
-                                    val stage = currentStage(person ,entries)
+                items(visiblePeople, key = {it.id}){ person ->
+                                    val stage = currentStage(person ,entries)?:"Aucune etape"
                                     Row {
                                         Text("${person.firstName} ${person.lastName}",
                                             style = MaterialTheme.typography.bodySmall,
